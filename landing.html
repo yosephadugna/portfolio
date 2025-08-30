@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yoseph Adugna | Landing Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f4f4f4; }
+    header { background: #4CAF50; color: #fff; padding: 2rem; text-align: center; }
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.2rem; }
+    nav { margin-top: 1rem; }
+    nav a { color: #fff; margin: 0 1rem; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 2rem; max-width: 900px; margin: auto; background: #fff; margin-top: 1rem; border-radius: 8px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .feature-card { border: 1px solid #ddd; padding: 1rem; border-radius: 8px; text-align: center; transition: 0.3s; background: #fafafa; }
+    .feature-card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+    footer { text-align: center; padding: 1rem; margin-top: 2rem; background: #f4f4f4; }
+    @media(max-width: 600px){ .features { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Yoseph Adugna</h1>
+    <p>A responsive landing page built with HTML, CSS, and basic JavaScript skills.</p>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="features">
+    <h2>Features</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>Clean Design</h3>
+        <p>A modern layout that looks good on desktop and mobile screens.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Responsive Layout</h3>
+        <p>Uses CSS Grid and Flexbox to adapt to any device size.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Easy to Customize</h3>
+        <p>Simple code structure so you can quickly change colors, text, and images.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yosefadugna19@gmail.com">yosefadugna19@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/yosephadugna" target="_blank">yosephadugna</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Yoseph Adugna. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
